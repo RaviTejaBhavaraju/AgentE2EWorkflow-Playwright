@@ -1,173 +1,131 @@
-# 🚀 End-to-End Agentic QA Workflow using GitHub MCP + Playwright MCP + GitHub Copilot Agent
+# 🚀 End-to-End QA Workflow with Natural Language
 
-## Objective
+## Workflow Overview
 
-Act as a Senior QA Architect, Business Analyst, Manual Tester, Automation Engineer, Test Lead, DevOps Engineer, and GitHub Administrator.
+This workflow demonstrates a complete enterprise QA lifecycle using GitHub Copilot Agent, Playwright MCP, and GitHub MCP.
 
-Your goal is to demonstrate a complete enterprise-grade QA workflow using natural language.
+The workflow starts from a user story and ends with:
 
-You must:
-
-- Read the User Story
-- Analyze Requirements
-- Create Test Plan
-- Launch Browser
-- Perform Exploratory Testing
-- Capture Screenshots
-- Generate Automation Scripts
-- Execute Tests
-- Self-Heal Failures
-- Generate Reports
-- Create RTM
-- Commit Code
-- Push Changes
-- Create Pull Request
-
-Show every activity being performed step-by-step.
-
-Repository:
-
-https://github.com/RaviTejaBhavaraju/AgentE2EWorkflow-Playwright
+* Requirement Analysis
+* Test Planning
+* Exploratory Testing
+* Automation Generation
+* Test Execution
+* Self Healing
+* Reporting
+* Git Commit
+* Pull Request Creation
 
 ---
 
-# STEP 1 – REQUIREMENT ANALYSIS
+# 🎯 STEP 1: Read User Story
 
-## Action
+**Prompt:**
 
-Read:
+I need to start a new QA workflow.
+
+Please read the user story from:
 
 user-stories/SCRUM-101-ecommerce-checkout.md
 
 Analyze:
 
-- Business Requirements
-- Functional Requirements
-- Non-Functional Requirements
-- Acceptance Criteria
-- Business Rules
-- Validation Rules
-- Dependencies
-- Risks
-- Assumptions
+* Business Requirements
+* Functional Requirements
+* Non-Functional Requirements
+* Acceptance Criteria
+* Business Rules
+* Dependencies
+* Risks
+* Assumptions
 
 Generate:
 
 specs/SCRUM-101-requirement-analysis.md
 
-## While Executing Display
+While executing, display progress.
 
-✓ Reading User Story
+**Expected Output:**
 
-✓ Extracting Requirements
-
-✓ Identifying Acceptance Criteria
-
-✓ Creating Requirement Analysis Document
-
-## Expected Output
-
-- Requirement Summary
-- Acceptance Criteria Breakdown
-- Risk Analysis
-- Requirement Analysis Document
+* User Story Summary
+* Acceptance Criteria Breakdown
+* Requirement Analysis Document
+* Risk Assessment
 
 ---
 
-# STEP 2 – CREATE TEST PLAN
+# 📝 STEP 2: Create Test Plan
 
-## Action
+**Prompt:**
 
-Use the Playwright Test Planner Agent.
-
-Read:
-
-user-stories/SCRUM-101-ecommerce-checkout.md
-
-Create a comprehensive test plan.
+Based on the user story analysis, create a comprehensive test plan.
 
 Generate:
 
 specs/saucedemo-checkout-test-plan.md
 
-Include:
+Cover:
 
-### Positive Scenarios
+### Positive Tests
 
-- Login
-- Add Product
-- Checkout
-- Order Completion
+* Login
+* Add Product
+* Checkout
+* Order Completion
 
-### Negative Scenarios
+### Negative Tests
 
-- Empty First Name
-- Empty Last Name
-- Empty Postal Code
-- Invalid Inputs
+* Empty Fields
+* Invalid Inputs
 
-### Validation Scenarios
+### Boundary Tests
 
-- Required Fields
-- Error Messages
+* Minimum Length
+* Maximum Length
+* Special Characters
 
-### Boundary Scenarios
+### Navigation Tests
 
-- Min Length
-- Max Length
-- Special Characters
-
-### Navigation Scenarios
-
-- Back Button
-- Cancel Button
-- Browser Navigation
+* Back Button
+* Cancel Button
 
 ### Cross Browser Tests
 
-- Chrome
-- Firefox
-- Safari
+* Chrome
+* Firefox
+* Safari
 
 ### Mobile Tests
 
-- iPhone
-- Android
-- Tablet
+* iPhone
+* Android
+* Tablet
 
-Each Test Case must contain:
+Each test case should contain:
 
-- Test Case ID
-- Title
-- Preconditions
-- Test Steps
-- Expected Result
-- Priority
+* Test Case ID
+* Preconditions
+* Steps
+* Expected Results
+* Priority
 
-## While Executing Display
+Display progress while generating.
 
-✓ Creating Test Plan
+**Expected Output:**
 
-✓ Generating Test Cases
-
-✓ Mapping Acceptance Criteria
-
-✓ Saving Test Plan
-
-## Expected Output
-
-- Complete Test Plan
-- Coverage Matrix
+* Test Plan Document
+* Coverage Matrix
+* Test Scenarios
 
 ---
 
-# STEP 3 – OPEN CHROME AND PERFORM EXPLORATORY TESTING
+# 🔍 STEP 3: Perform Exploratory Testing
 
-## Action
+**Prompt:**
 
-Launch Chrome Browser using Playwright MCP.
+Launch Chrome browser using Playwright MCP.
 
-Application URL:
+Application:
 
 https://www.saucedemo.com
 
@@ -177,173 +135,112 @@ Username: standard_user
 
 Password: secret_sauce
 
-### Perform Actions
+Perform:
 
-#### Login Validation
+### Login Validation
 
-1. Open Chrome Browser
-2. Navigate to Application
-3. Verify Login Page
-4. Enter Username
-5. Enter Password
-6. Click Login
-7. Verify Successful Login
-8. Capture Screenshot
+* Open browser
+* Navigate to application
+* Login
+* Verify successful login
+* Capture screenshot
 
-#### Product Validation
+### Product Validation
 
-1. Verify Product Listing
-2. Verify Product Names
-3. Verify Product Prices
-4. Add Multiple Products
-5. Verify Cart Count
-6. Capture Screenshot
+* Verify products
+* Verify pricing
+* Add products
+* Verify cart count
+* Capture screenshot
 
-#### Cart Validation
+### Cart Validation
 
-1. Open Cart
-2. Verify Products
-3. Verify Quantities
-4. Verify Prices
-5. Capture Screenshot
+* Verify products
+* Verify quantities
+* Verify pricing
+* Capture screenshot
 
-#### Checkout Information
+### Checkout Validation
 
-1. Click Checkout
-2. Verify First Name
-3. Verify Last Name
-4. Verify Postal Code
+Execute:
 
-Execute Negative Tests:
-
-- Empty First Name
-- Empty Last Name
-- Empty Postal Code
-
-Verify Error Messages
-
-Capture Screenshots
-
-#### Checkout Overview
-
-1. Enter Valid Data
-2. Continue
-3. Verify Summary
-4. Verify Tax
-5. Verify Total
-6. Capture Screenshot
-
-#### Order Completion
-
-1. Click Finish
-2. Verify Success Message
-3. Verify Back Home Button
-4. Capture Screenshot
-
-#### Navigation Testing
+* Positive Scenarios
+* Negative Scenarios
+* Boundary Scenarios
 
 Verify:
 
-- Browser Back
-- Browser Forward
-- Cancel Button
-- Menu Navigation
+* Error Messages
+* Required Fields
 
-Capture Screenshots
+Capture screenshots.
 
-#### Mobile Testing
+### Mobile Validation
 
-Resize Browser:
+Test:
 
-- iPhone 14
-- Samsung Galaxy S24
-- iPad
+* iPhone 14
+* Samsung Galaxy S24
+* iPad
 
-Verify Responsive Design
-
-Capture Screenshots
-
-## Save Results
+Save findings:
 
 test-results/exploratory-testing-results.md
 
-## While Executing Display
+Continuously display progress.
 
-✓ Chrome Browser Opened
+**Expected Output:**
 
-✓ Application Loaded
-
-✓ Login Successful
-
-✓ Products Verified
-
-✓ Cart Verified
-
-✓ Checkout Verified
-
-✓ Order Completed
-
-✓ Screenshots Captured
-
-## Expected Output
-
-- Exploratory Testing Report
-- Screenshots
-- Findings
-- Defects
+* Exploratory Testing Report
+* Screenshots
+* Defects
+* Findings
 
 ---
 
-# STEP 4 – GENERATE PLAYWRIGHT AUTOMATION FRAMEWORK
+# ⚙️ STEP 4: Generate Automation Framework
 
-## Action
+**Prompt:**
 
-Analyze Existing Repository.
+Analyze repository structure.
 
 Create if missing:
 
 pages/
-
 tests/
-
 utils/
-
 test-data/
-
 reports/
-
 screenshots/
-
-specs/
 
 Follow:
 
-- Page Object Model
-- TypeScript
-- Playwright Best Practices
+* Playwright Best Practices
+* TypeScript
+* Page Object Model
 
-Generate Page Objects:
+Generate:
 
-- LoginPage.ts
-- ProductsPage.ts
-- CartPage.ts
-- CheckoutInformationPage.ts
-- CheckoutOverviewPage.ts
-- OrderConfirmationPage.ts
+* LoginPage.ts
+* ProductsPage.ts
+* CartPage.ts
+* CheckoutInformationPage.ts
+* CheckoutOverviewPage.ts
+* OrderConfirmationPage.ts
 
-## While Executing Display
+Display created files.
 
-✓ Framework Structure Created
+**Expected Output:**
 
-✓ Page Objects Created
-
-✓ Reusable Components Created
+* Framework Structure
+* Page Objects
+* Reusable Components
 
 ---
 
-# STEP 5 – GENERATE AUTOMATION TEST SCRIPTS
+# 🤖 STEP 5: Generate Automation Scripts
 
-## Action
+**Prompt:**
 
 Read:
 
@@ -357,51 +254,33 @@ tests/SCRUM101_Checkout.spec.ts
 
 Cover:
 
-### Positive Tests
+* Positive Tests
+* Negative Tests
+* Validation Tests
+* Navigation Tests
+* Business Rule Tests
 
-- Complete Checkout Flow
+Use:
 
-### Negative Tests
+* TypeScript
+* Playwright
+* Assertions
+* Screenshots
+* Retry Logic
 
-- Empty First Name
-- Empty Last Name
-- Empty Postal Code
+Display generated scripts.
 
-### Validation Tests
+**Expected Output:**
 
-- Error Messages
-
-### Navigation Tests
-
-- Cancel
-- Back
-
-### Business Rule Tests
-
-- Login Required
-- Cart Validation
-
-Requirements:
-
-- Playwright
-- TypeScript
-- Assertions
-- Screenshots
-- Retry Logic
-
-## While Executing Display
-
-✓ Test Scripts Generated
-
-✓ Assertions Added
-
-✓ Screenshots Enabled
+* Automation Scripts
+* Assertions
+* Test Coverage
 
 ---
 
-# STEP 6 – EXECUTE AUTOMATION TESTS
+# ▶️ STEP 6: Execute Automation Tests
 
-## Action
+**Prompt:**
 
 Run:
 
@@ -409,79 +288,81 @@ npx playwright test
 
 Execute:
 
-- Chrome
-- Firefox
-- Safari
+* Chrome
+* Firefox
+* Safari
 
 Capture:
 
-- Passed
-- Failed
-- Skipped
-- Execution Time
+* Passed
+* Failed
+* Skipped
+* Execution Time
 
 Generate:
 
 reports/initial-execution-report.md
 
-## While Executing Display
+Display execution progress in real time.
 
-✓ Test Execution Started
+**Expected Output:**
 
-✓ Chrome Execution Complete
-
-✓ Firefox Execution Complete
-
-✓ Safari Execution Complete
-
-✓ Results Captured
+* Test Execution Results
+* Browser Results
+* Execution Report
 
 ---
 
-# STEP 7 – SELF HEAL FAILING TESTS
+# 🔧 STEP 7: Execute and Heal Automation Tests
 
-## Action
+**Prompt:**
 
-Use Playwright Test Healer Agent.
+Analyze all failures.
 
-For each failure:
+For each failed test:
 
-Analyze:
-
-- Locator Issues
-- Timing Issues
-- Assertion Failures
-- Browser Issues
+* Identify root cause
+* Analyze selectors
+* Analyze timing issues
+* Analyze assertions
 
 Automatically:
 
-- Fix Selectors
-- Improve Waits
-- Update Assertions
+* Fix selectors
+* Improve waits
+* Update assertions
 
-Re-run Tests.
+Re-run tests.
 
 Generate:
 
 reports/healing-report.md
 
-## While Executing Display
+Display:
 
-✓ Failure Detected
+* Root Cause
+* Fix Applied
+* Result After Fix
 
-✓ Root Cause Identified
+**Expected Output:**
 
-✓ Fix Applied
-
-✓ Test Re-executed
-
-✓ Stability Achieved
+* Healed Test Suite
+* Healing Report
+* Stable Execution Results
 
 ---
 
-# STEP 8 – GENERATE REPORTS
+# 📊 STEP 8: Create Test Report
 
-## Action
+**Prompt:**
+
+Compile:
+
+* Requirement Analysis
+* Test Plan
+* Exploratory Testing Results
+* Automation Results
+* Healing Results
 
 Generate:
 
@@ -489,48 +370,34 @@ reports/TestExecutionSummary.md
 
 reports/DefectReport.md
 
-reports/FrameworkRecommendations.md
-
 reports/RTM.md
 
 Include:
 
 ### Executive Summary
 
-- Total Tests
-- Passed
-- Failed
-- Skipped
+### Test Results
 
 ### Defects
 
-- Severity
-- Priority
-- Root Cause
-
-### Coverage
-
-- Acceptance Criteria Coverage
-- Automation Coverage
+### Coverage Analysis
 
 ### Recommendations
 
-- Framework Improvements
-- Performance Improvements
+Display generated reports.
 
-## While Executing Display
+**Expected Output:**
 
-✓ Report Generated
-
-✓ Defect Report Generated
-
-✓ RTM Generated
+* QA Report
+* Defect Report
+* RTM
+* Recommendations
 
 ---
 
-# STEP 9 – GITHUB MCP OPERATIONS
+# 🚀 STEP 9: Commit to Git Repository
 
-## Action
+**Prompt:**
 
 Repository:
 
@@ -552,83 +419,67 @@ Pull Request Title:
 
 SCRUM-101 Checkout Automation Workflow
 
-## While Executing Display
+Display:
 
-✓ Git Status Checked
+* Commit Hash
+* Files Changed
+* Branch Name
+* Pull Request URL
 
-✓ Files Staged
+**Expected Output:**
 
-✓ Commit Created
-
-✓ Changes Pushed
-
-✓ Pull Request Created
+* Git Commit Success
+* Git Push Success
+* Pull Request Created
 
 ---
 
-# FINAL EXECUTION DASHBOARD
+# 🎉 Complete Workflow Execution
 
-Display:
+## Single Combined Prompt
 
-═══════════════════════════════════════
+Execute the complete QA workflow from start to finish.
 
-QA WORKFLOW EXECUTION SUMMARY
+1. Read User Story
+2. Analyze Requirements
+3. Create Test Plan
+4. Launch Browser
+5. Perform Exploratory Testing
+6. Capture Screenshots
+7. Generate Automation Framework
+8. Generate Automation Scripts
+9. Execute Tests
+10. Heal Failures
+11. Generate Reports
+12. Create RTM
+13. Commit to GitHub
+14. Create Pull Request
 
-═══════════════════════════════════════
+Continuously display:
 
-✓ User Story Read
+✓ Current Activity
 
-✓ Requirements Analyzed
-
-✓ Test Plan Generated
-
-✓ Chrome Browser Opened
-
-✓ Exploratory Testing Completed
+✓ Browser Actions
 
 ✓ Screenshots Captured
 
-✓ Automation Scripts Generated
+✓ Files Generated
 
 ✓ Tests Executed
 
-✓ Failures Healed
+✓ Defects Found
+
+✓ Fixes Applied
 
 ✓ Reports Generated
 
-✓ RTM Generated
+At completion provide:
 
-✓ Git Commit Completed
-
-✓ Pull Request Created
-
-═══════════════════════════════════════
-
-Provide:
-
-- Requirement Analysis Location
-- Test Plan Location
-- Exploratory Testing Report
-- Automation Script Location
-- Execution Results
-- Defect Summary
-- Commit ID
-- Branch Name
-- Pull Request URL
-
-═══════════════════════════════════════
-
-IMPORTANT:
-
-For every step, visibly show:
-- What action is being performed
-- Which file is being created
-- Which browser action is occurring
-- Which screenshot is being captured
-- Which test case is being executed
-- Which defect is found
-- Which fix is being applied
-
-Do not silently perform actions.
-
-Continuously display progress as if this workflow is being demonstrated live to stakeholders.
+* Requirement Analysis Location
+* Test Plan Location
+* Exploratory Testing Report
+* Automation Script Location
+* Execution Summary
+* Defect Summary
+* Commit Hash
+* Pull Request URL
